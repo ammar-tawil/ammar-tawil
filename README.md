@@ -19,8 +19,8 @@
 
 I am a highly driven **Digital Engineer** based in Sydney, with over **15 years of operational leadership** integrated with deep technical expertise in structural/mechanical engineering, data analytics, and artificial intelligence.
 
-- 🎓 **Currently Studying:** Graduate Certificate in Technology Management — **UTS** (Expected Sep 2025)
-- 🏆 **Recent Achievement:** High Distinction (89) in Digital Engineering for Infrastructure & Facilities — UTS
+- 🎓 **Currently Studying:** Graduate Certificate in Technology Management, **UTS** (Expected Sep 2025)
+- 🏆 **Recent Achievement:** High Distinction (89) in Digital Engineering for Infrastructure & Facilities, UTS
 - 💼 **Industry Background:** Operations Management, scaling local FMCG businesses into national retail distribution (iBakery, Yasmine's Fine Food)
 - 🌱 **Always Learning:** AI & Machine Learning architectures, Cloud deployments, Advanced BIM strategies
 
